@@ -1,4 +1,4 @@
-# Welcome to the "Introduction to Data Engineering" workshop series! 
+# Welcome to an Introduction to Data Engineering workshop! 
 
 This series is designed to provide a foundational understanding of data engineering, covering essential tools, techniques, and best practices. 
 
@@ -7,7 +7,7 @@ This series is designed to provide a foundational understanding of data engineer
 ****
 ## Resources for Workshops:
 
-### Workshop 1: Building Python webapps with Streamlit and Gradio (Part-1) (01/29/2024) <br> [Streamlit -  Colab Notebook](https://colab.research.google.com/drive/1OvI9VEKUDIHCy3Qu1bOaf6mxkNPXzWgP) <br> [Gradio - Colab Notebook](https://colab.research.google.com/drive/1sKi2vpeXyvseWAWc_aU-Q2vwxx_JeTUp) <br> [Presentation PDF](slides/01_29_streamlit_gradio_part-1.pdf)
+### Workshop 1: Building Python web apps with Streamlit and Gradio (Part-1) (01/29/2024) <br> [Streamlit -  Colab Notebook](https://colab.research.google.com/drive/1OvI9VEKUDIHCy3Qu1bOaf6mxkNPXzWgP) <br> [Gradio - Colab Notebook](https://colab.research.google.com/drive/1sKi2vpeXyvseWAWc_aU-Q2vwxx_JeTUp) <br> [Presentation PDF](slides/01_29_streamlit_gradio_part-1.pdf)
 
 ### Workshop 2: Deploying ML models with Streamlit and Gradio (Part-2) (02/05/2024)
 
