@@ -12,7 +12,7 @@ This series is designed to provide a foundational understanding of data engineer
 ### Workshop 2: Deploying ML models with Streamlit and Gradio (Part-2) (02/05/2024) <br> [Streamlit - Notebook](https://colab.research.google.com/drive/1ja3TjODBwDQtFBxWH72LQMNQw0_QWlKj?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_streamlit.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Gradio - Notebook](https://colab.research.google.com/drive/1es-RfRuIYIL1ZZMDFz4onaGpJ4bKGT6e?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_gradio.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Presentation Slides](slides/02_05_streamlit_gradio_part-2.pdf)
 ****
 Created: 01/25/2024 (Shashank Yadav); 
-Last update: 01/29/2024 (Shashank Yadav)
+Last update: 02/08/2024 (Shashank Yadav)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
