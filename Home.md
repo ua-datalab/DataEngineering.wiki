@@ -1,4 +1,4 @@
-# Welcome to an Introduction to Data Engineering workshop! 
+# Welcome to an Introduction to Data Engineering workshop Wiki! 
 
 This series is designed to provide a foundational understanding of data engineering, covering essential tools, techniques, and best practices. 
 
@@ -7,9 +7,16 @@ This series is designed to provide a foundational understanding of data engineer
 ****
 ## Resources for Workshops:
 
-### Workshop 1: Building Python web apps with Streamlit and Gradio (Part-1) (01/29/2024) <br> [Streamlit -  Notebook](https://colab.research.google.com/drive/1OvI9VEKUDIHCy3Qu1bOaf6mxkNPXzWgP) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/01_Workshop_Jan_29_2024_streamlit.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br>  [Gradio - Notebook ](https://colab.research.google.com/drive/1sKi2vpeXyvseWAWc_aU-Q2vwxx_JeTUp)  <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/01_Workshop_Jan_29_2024_gradio.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Presentation Slides](slides/01_29_streamlit_gradio_part-1.pdf)
+### Workshop 1: Building Python web apps with Streamlit and Gradio (Part 1) (01/29/2024) <br> [Streamlit -  Notebook](https://colab.research.google.com/drive/1OvI9VEKUDIHCy3Qu1bOaf6mxkNPXzWgP) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/01_Workshop_Jan_29_2024_streamlit.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br>  [Gradio - Notebook ](https://colab.research.google.com/drive/1sKi2vpeXyvseWAWc_aU-Q2vwxx_JeTUp)  <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/01_Workshop_Jan_29_2024_gradio.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Presentation Slides](slides/01_29_streamlit_gradio_part-1.pdf) <br> [Youtube Video](https://www.youtube.com/watch?v=wx69LAdzprk)
 
-### Workshop 2: Deploying ML models with Streamlit and Gradio (Part-2) (02/05/2024) <br> [Streamlit - Notebook](https://colab.research.google.com/drive/1ja3TjODBwDQtFBxWH72LQMNQw0_QWlKj?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_streamlit.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Gradio - Notebook](https://colab.research.google.com/drive/1es-RfRuIYIL1ZZMDFz4onaGpJ4bKGT6e?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_gradio.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Presentation Slides](slides/02_05_streamlit_gradio_part-2.pdf)
+
+### Workshop 2: Deploying ML models with Streamlit and Gradio (Part 2) (02/05/2024) <br> [Streamlit - Notebook](https://colab.research.google.com/drive/1ja3TjODBwDQtFBxWH72LQMNQw0_QWlKj?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_streamlit.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Gradio - Notebook](https://colab.research.google.com/drive/1es-RfRuIYIL1ZZMDFz4onaGpJ4bKGT6e?usp=sharing) <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/02_Workshop_Feb_05_2024_gradio.ipynb"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> </a> <br> [Presentation Slides](slides/02_05_streamlit_gradio_part-2.pdf) <br> [Youtube Video](https://www.youtube.com/watch?v=8U-Bxxh0zpc)
+
+
+### Workshop 3: Introduction to SQL and duckDB (Part 1) (02/12/2024) <br> SQL and duckDB Notebook: <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/03_Workshop_Feb_12_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](slides/02_12_intro_to_SQL.pdf)
+
+### Workshop 4: Introduction to SQL and duckDB (Part 2) (02/19/2024) <br>
+
 ****
 Created: 01/25/2024 (Shashank Yadav); 
 Last update: 02/08/2024 (Shashank Yadav)
