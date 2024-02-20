@@ -15,7 +15,7 @@ This series is designed to provide a foundational understanding of data engineer
 
 ### Workshop 3: Introduction to SQL and duckDB (Part 1) (02/12/2024) <br> SQL and duckDB Notebook: <a target="_blank" href="https://colab.research.google.com/github/ua-datalab/DataEngineering/blob/main/03_Workshop_Feb_12_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](slides/02_12_intro_to_SQL.pdf)
 
-### Workshop 4: Introduction to SQL and duckDB (Part 2) (02/19/2024) <br>
+### Workshop 4: Introduction to SQL and duckDB (Part 2) (02/19/2024) <br> SQL and duckDB Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/04_Workshop_Feb_19_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
 
 ****
 Created: 01/25/2024 (Shashank Yadav); 
