@@ -19,7 +19,7 @@ This series is designed to provide a foundational understanding of data engineer
 
 ### Workshop 5: Introduction to noSQL Part-1 (mongoDB-Pymongo) (02/26/2024) <br> mongoDB-Pymongo Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/05_Workshop_Feb_26_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/02_26_NoSQL_Part1.pdf)
 
-### Workshop 6: Introduction to noSQL Part-1 (Cassandra)(03/11/2024) <br> Cassandra Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/06_Workshop_Mar_11_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/03_11_NoSQL_Part2.pdf)
+### Workshop 6: Introduction to noSQL Part-2 (Cassandra)(03/11/2024) <br> Cassandra Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/06_Workshop_Mar_11_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/03_11_NoSQL_Part2.pdf)
 
 ****
 Created: 01/25/2024 (Shashank Yadav); 
