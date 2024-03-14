@@ -17,9 +17,13 @@ This series is designed to provide a foundational understanding of data engineer
 
 ### Workshop 4: Introduction to SQL and duckDB (Part 2) (02/19/2024) <br> SQL and duckDB Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/04_Workshop_Feb_19_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/02_19_SQL_Part2.pdf)
 
+### Workshop 5: Introduction to noSQL Part-1 (mongoDB-Pymongo) (02/26/2024) <br> mongoDB-Pymongo Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/05_Workshop_Feb_26_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/02_26_NoSQL_Part1.pdf)
+
+### Workshop 6: Introduction to noSQL Part-1 (Cassandra)(03/11/2024) <br> Cassandra Notebook: <a target="_blank" href="https://github.com/ua-datalab/DataEngineering/blob/main/06_Workshop_Mar_11_2024.ipynb"> <img  src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/> <br> [Presentation Slides](https://github.com/ua-datalab/DataEngineering/blob/main/slides/03_11_NoSQL_Part2.pdf)
+
 ****
 Created: 01/25/2024 (Shashank Yadav); 
-Last update: 02/08/2024 (Shashank Yadav)
+Last update: 03/14/2024 (Shashank Yadav)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
